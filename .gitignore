@@ -1,0 +1,9 @@
+node_modules
+pnpm-lock.yaml
+.env
+.env.local
+apps/api/.env
+apps/api/dev.db
+apps/api/dist
+.next
+.DS_Store
